@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="ja"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>OpenTV 日本語まとめ(縦型スライド)</title>
+<meta name="description" content="OpenDesignが2026年12月23日に発表したオープンソースのAI映像スタジオ「OpenTV」を、スマホ向けの縦型スライドで日本語にまとめました。">
+<style>:root{--u:min(1vw,5.4px)}
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--bg:#0b0c10;--card:#16181f;--line:#2a2d38;--text:#f4f5f8;--sub:#a8acb9;--mint:#8ef5c1;--lav:#b79cff;--amber:#ffd27a}
+body{background:#000;color:var(--text);font-family:"Hiragino Sans","Hiragino Kaku Gothic ProN","Noto Sans JP","Yu Gothic UI","Meiryo",system-ui,sans-serif;line-height:1.6;-webkit-text-size-adjust:100%}
+.slide{width:calc(100*var(--u));height:calc(177.78*var(--u));margin:0 auto;background:var(--bg);position:relative;overflow:hidden;padding:calc(8*var(--u)) calc(7*var(--u)) calc(11*var(--u));display:flex;flex-direction:column}
+.slide::before{content:"";position:absolute;left:0;top:0;right:0;height:calc(1.2*var(--u));background:linear-gradient(90deg,var(--mint),var(--lav))}
+.kicker{font-size:calc(3.3*var(--u));letter-spacing:.08em;color:var(--mint);font-weight:700;margin-bottom:calc(2.2*var(--u))}
+.kicker .no{color:var(--sub);font-weight:400;margin-right:calc(1.5*var(--u))}
+h1{font-size:calc(10*var(--u));line-height:1.25;font-weight:800;margin-bottom:calc(3*var(--u))}
+h2{font-size:calc(7.4*var(--u));line-height:1.35;font-weight:800;margin-bottom:calc(4*var(--u))}
+h2 em,h1 em{font-style:normal;color:var(--mint)}
+p,li{font-size:calc(4.5*var(--u))}
+p+p{margin-top:calc(2.5*var(--u))}
+.lead{font-size:calc(5.2*var(--u));line-height:1.55;color:var(--text)}
+.sub{color:var(--sub)}
+.small{font-size:calc(3.5*var(--u));color:var(--sub);line-height:1.55}
+.img{width:100%;border-radius:calc(2*var(--u));border:1px solid var(--line);display:block}
+.cap{font-size:calc(3.2*var(--u));color:var(--sub);margin-top:calc(1.4*var(--u));line-height:1.5}
+.cards{display:flex;flex-direction:column;gap:calc(2.6*var(--u))}
+.card{background:var(--card);border:1px solid var(--line);border-radius:calc(2.4*var(--u));padding:calc(3.6*var(--u)) calc(4*var(--u))}
+.card b{display:block;font-size:calc(5*var(--u));color:var(--mint);margin-bottom:calc(.8*var(--u))}
+.card span{font-size:calc(4.1*var(--u));color:var(--sub);line-height:1.55;display:block}
+.card.lav b{color:var(--lav)}
+ul.dots{list-style:none}
+ul.dots li{position:relative;padding-left:calc(5*var(--u));margin-bottom:calc(2.2*var(--u));line-height:1.55}
+ul.dots li::before{content:"";position:absolute;left:0;top:calc(2.3*var(--u));width:calc(2*var(--u));height:calc(2*var(--u));border-radius:50%;background:var(--mint)}
+ol.steps{list-style:none;counter-reset:s}
+ol.steps li{counter-increment:s;position:relative;padding:calc(2.4*var(--u)) calc(3*var(--u)) calc(2.4*var(--u)) calc(13*var(--u));margin-bottom:calc(2*var(--u));background:var(--card);border:1px solid var(--line);border-radius:calc(2.4*var(--u));font-size:calc(4.4*var(--u));line-height:1.5}
+ol.steps li::before{content:counter(s);position:absolute;left:calc(3.2*var(--u));top:50%;margin-top:calc(-3.6*var(--u));width:calc(7.2*var(--u));height:calc(7.2*var(--u));border-radius:50%;background:var(--mint);color:#0b0c10;font-weight:800;font-size:calc(4.2*var(--u));line-height:calc(7.2*var(--u));text-align:center}
+.note{margin-top:auto;border-left:calc(1*var(--u)) solid var(--lav);padding:calc(2.4*var(--u)) calc(3.6*var(--u));background:#14121e;border-radius:0 calc(2*var(--u)) calc(2*var(--u)) 0;font-size:calc(4.1*var(--u));line-height:1.6}
+.bars{display:flex;flex-direction:column;gap:calc(3.4*var(--u));margin:calc(1*var(--u)) 0 calc(4*var(--u))}
+.bar .lbl{font-size:calc(4.1*var(--u));margin-bottom:calc(1.2*var(--u))}
+.bar .row{display:flex;align-items:center;gap:calc(2.4*var(--u))}
+.bar .fill{height:calc(7*var(--u));border-radius:calc(1.4*var(--u));background:var(--line)}
+.bar.hi .fill{background:linear-gradient(90deg,var(--mint),#5ed9a0)}
+.bar .val{font-size:calc(5.4*var(--u));font-weight:800;white-space:nowrap}
+.bar.hi .val{color:var(--mint)}
+.chips{display:flex;flex-wrap:wrap;gap:calc(1.6*var(--u));margin-top:calc(1.2*var(--u))}
+.chip{font-size:calc(3.6*var(--u));padding:calc(.9*var(--u)) calc(2.4*var(--u));border:1px solid var(--line);border-radius:calc(5*var(--u));background:#1b1e27}
+.group{margin-bottom:calc(2.4*var(--u))}
+.group .gt{font-size:calc(4.4*var(--u));font-weight:700;color:var(--lav)}
+.big{font-size:calc(13*var(--u));font-weight:800;color:var(--mint);line-height:1.1}
+.code{font-family:monospace;font-size:calc(3.4*var(--u));background:#05060a;border:1px solid var(--line);border-radius:calc(2*var(--u));padding:calc(3*var(--u));color:#cfe;line-height:1.5;word-break:break-all}
+.quote{font-size:calc(4.8*var(--u));line-height:1.6;font-weight:700;padding:calc(4*var(--u));background:var(--card);border-radius:calc(2.4*var(--u));border:1px solid var(--line)}
+.quote .who{display:block;font-size:calc(3.6*var(--u));font-weight:400;color:var(--sub);margin-top:calc(2*var(--u))}
+.links a{color:var(--mint);text-decoration:none;word-break:break-all}
+.links .card span{color:var(--mint)}
+.foot{position:absolute;left:calc(7*var(--u));right:calc(7*var(--u));bottom:calc(3.6*var(--u));font-size:calc(2.8*var(--u));color:#6c7080;display:flex;justify-content:space-between}
+.sp{flex:1}
+.mt2{margin-top:calc(2*var(--u))}.mt4{margin-top:calc(4*var(--u))}.mb4{margin-bottom:calc(4*var(--u))}
+.two{display:flex;flex-direction:column;gap:calc(2*var(--u))}
+.two .img{height:calc(46*var(--u));object-fit:cover}
+
+html{scroll-snap-type:y mandatory;background:#000}
+.slide{scroll-snap-align:start;margin-bottom:calc(1.5*var(--u))}
+@media (min-width:600px){body{padding:24px 0}.slide{margin-bottom:24px;border-radius:12px}}
+</style></head><body>
+<section class="slide"><div class="kicker"><span class="no">01 / 14</span>AI映像ニュース 2026.12.23</div>
+<h1><em>OpenTV</em><br>登場</h1>
+<p class="lead">台本とテンプレートから短編ドラマやアニメを作る、オープンソースのAI映像スタジオ</p>
+<img class="img mt4" src="img/opentv-hero.jpg" alt="OpenTV のメインビジュアル">
+<p class="cap">画像: OpenDesign TV 公式GitHubより</p>
+<div class="sp"></div>
+<p class="small">発表: OpenDesign(米サンフランシスコ)<br>正式名は「OpenDesign TV」</p>
+<div class="foot"><span>OpenTV 日本語まとめ</span><span>1</span></div></section><section class="slide"><div class="kicker"><span class="no">02 / 14</span>ひとことで言うと</div>
+<h2>有料サービスの<em>代わり</em>を、<br>無料で手元に</h2>
+<div class="cards">
+ <div class="card"><b>オープンソース</b><span>ライセンスはApache-2.0。テンプレート集も同じ条件で使えます</span></div>
+ <div class="card"><b>自分のパソコンで動く</b><span>作品のデータは手元のフォルダに残ります</span></div>
+ <div class="card"><b>200以上のテンプレート</b><span>白紙ではなく、物語のひな形から作り始めます</span></div>
+</div>
+<div class="note">発表文では、HiggsfieldやLibTVのような、中身が見えない月額制のサービスの代わりになることを掲げています</div>
+<div class="foot"><span>OpenTV 日本語まとめ</span><span>2</span></div></section><section class="slide"><div class="kicker"><span class="no">03 / 14</span>何を作るための道具?</div>
+<h2>縦型ドラマ時代の<br><em>制作スタジオ</em></h2>
+<div class="cards">
+ <div class="card"><b>短編ドラマ</b><span>スマホで見る縦型の連続ドラマ。ReelShortやDramaBoxのような配信アプリ向け</span></div>
+ <div class="card"><b>アニメ・モーションコミック</b><span>小説や漫画を動く作品に</span></div>
+ <div class="card lav"><b>ブランド広告</b><span>一般の人が撮ったような雰囲気の広告動画</span></div>
+ <div class="card lav"><b>ミュージックビデオ・映画風の作品</b><span>公式サイトの分類より</span></div>
+</div>
+<div class="foot"><span>OpenTV 日本語まとめ</span><span>3</span></div></section><section class="slide"><div class="kicker"><span class="no">04 / 14</span>白紙から始めない</div>
+<h2><em>200以上</em>の<br>テンプレート</h2>
+<ul class="dots">
+ <li>縦型ドラマのヒット作の作り方をもとにした「ひな形」</li>
+ <li>Remixボタンで複製し、配役・画風・声・言語を差し替え</li>
+ <li>縦9:16と横16:9、30〜60秒と60秒以上で絞り込める</li>
+</ul>
+<img class="img mt2" src="img/home.jpg" alt="OpenTV のホーム画面">
+<p class="cap">ホーム画面。白紙・手元のファイル・テンプレートから始め方を選ぶ(公式GitHubより)</p>
+<div class="sp"></div>
+<p class="small">数は発表文で「200以上」、公式サイトでは「210以上」</p>
+<div class="foot"><span>OpenTV 日本語まとめ</span><span>4</span></div></section><section class="slide"><div class="kicker"><span class="no">05 / 14</span>作業の流れ</div>
+<h2>台本から完成版まで<br><em>6つの工程</em></h2>
+<ol class="steps">
+ <li>台本を場面とカットに分ける</li>
+ <li>人物の三面図・衣装・背景の参考画像を作る</li>
+ <li>参考画像を各話の「画像から動画」に差し込む</li>
+ <li>カットの大事さと費用で、使うモデルを選び分ける</li>
+ <li>FFmpegでタイムラインに並べる</li>
+ <li>完成版をMP4で書き出す</li>
+</ol>
+<div class="note">工程ごとに別々の部品なので、1カットが失敗しても全部をやり直さずに済みます</div>
+<div class="foot"><span>OpenTV 日本語まとめ</span><span>5</span></div></section><section class="slide"><div class="kicker"><span class="no">06 / 14</span>無限キャンバス</div>
+<h2>カットを線でつなぐ<br><em>作業台</em></h2>
+<img class="img" src="img/workspace.jpg" alt="OpenTV のキャンバス画面">
+<p class="cap">キャンバス画面。左に人物と衣装、中央に場面、右にカット。右端がAI監督との対話欄(公式GitHubより)</p>
+<ul class="dots mt4">
+ <li>一つのアイデアから絵コンテを組み立てる</li>
+ <li>人物や背景の設定画を作り、全カットで使い回す</li>
+ <li>「Run All」でまとめて生成</li>
+</ul>
+<div class="foot"><span>OpenTV 日本語まとめ</span><span>6</span></div></section><section class="slide"><div class="kicker"><span class="no">07 / 14</span>仕上げと演出</div>
+<h2>タイムライン編集と<br><em>3Dの演出机</em></h2>
+<div class="two">
+ <div><img class="img" src="img/editor.jpg" alt="タイムライン編集画面"><p class="cap">タイムラインで、カット・声・字幕を整える</p></div>
+ <div><img class="img" src="img/director-3d.jpg" alt="3D演出机の画面"><p class="cap">3Dの演出机「Sculta」でカメラの位置と角度を決める。公式はGPU不要と説明</p></div>
+</div>
+<p class="small mt2">画像: OpenDesign TV 公式GitHubより</p>
+<div class="foot"><span>OpenTV 日本語まとめ</span><span>7</span></div></section><section class="slide"><div class="kicker"><span class="no">08 / 14</span>AIエージェントと組む</div>
+<h2>あなたのエージェントが<br><em>撮影班</em>になる</h2>
+<p class="lead">公式サイトのうたい文句は「Your Agent is a full film crew」</p>
+<ul class="dots mt4">
+ <li>Claude Code・Codexなど<b>20以上</b>のコーディングエージェントとMCP・CLIでつながる(GitHubの説明では22種類)</li>
+ <li>台本の分解からキャンバス操作、口の動き合わせ、仕上げまでをエージェントに任せられる</li>
+ <li>導入は、公式サイトにある「インストール用の一文」をエージェントに貼るだけ</li>
+</ul>
+<div class="sp"></div>
+<p class="small">エージェントが使える道具(MCPツール)の数は、GitHubでは41、公式サイトでは49と書かれています</p>
+<div class="foot"><span>OpenTV 日本語まとめ</span><span>8</span></div></section><section class="slide"><div class="kicker"><span class="no">09 / 14</span>手元で動く</div>
+<h2>自分のパソコン、<br><em>自分の鍵</em>で</h2>
+<ul class="dots">
+ <li>プロジェクトは普通のフォルダに保存</li>
+ <li>ログイン不要。自分のAPIキーを使える</li>
+ <li>クラウドの順番待ちがない(発表文より)</li>
+ <li>macOS・Windows・Linux。デスクトップアプリとブラウザ版</li>
+</ul>
+<div class="card mt4"><b>動かすのに必要なもの</b><span>Node.js 22.19以上 / FFmpeg / 動画モデルのAPIキー(または同社の有料プラン「OpenDesign Go」へのログイン)</span></div>
+<div class="foot"><span>OpenTV 日本語まとめ</span><span>9</span></div></section><section class="slide"><div class="kicker"><span class="no">10 / 14</span>費用の話(公式の主張)</div>
+<h2>1話あたりの費用を<br><em>およそ10分の1</em>に</h2>
+<div class="bars">
+ <div class="bar hi"><div class="lbl">OpenTV(安いモデルと組み合わせ)</div><div class="row"><div class="fill" style="width:8%"></div><div class="val">約0.20ドル</div></div></div>
+ <div class="bar"><div class="lbl">高性能モデル1本だけ</div><div class="row"><div class="fill" style="width:40%"></div><div class="val">約1.35ドル</div></div></div>
+ <div class="bar"><div class="lbl">閉じた有料サービスのクレジット</div><div class="row"><div class="fill" style="width:70%"></div><div class="val">約2.40ドル</div></div></div>
+</div>
+<p>台詞だけのカットは安いモデル、見せ場は高性能モデル、とカットごとに使い分ける考え方です</p>
+<div class="note">公式サイトに載っている数字で、条件の詳細は書かれていません。独自には確かめていません</div>
+<div class="foot"><span>OpenTV 日本語まとめ</span><span>10</span></div></section><section class="slide"><div class="kicker"><span class="no">11 / 14</span>使えるモデル</div>
+<h2>自分のキーで<br><em>631以上</em>のモデル</h2>
+<div class="group"><div class="gt">動画</div><div class="chips"><span class="chip">MiniMax H3</span><span class="chip">Kling 4.5</span><span class="chip">Seedance 2.5</span><span class="chip">HappyWan</span><span class="chip">MAGI-2</span></div></div>
+<div class="group"><div class="gt">画像</div><div class="chips"><span class="chip">Nano Banana 3</span><span class="chip">Seedream 5.5</span><span class="chip">GPT Image</span><span class="chip">FLUX</span></div></div>
+<div class="group"><div class="gt">台本・声</div><div class="chips"><span class="chip">DeepSeek V4.1 Flash</span><span class="chip">ElevenLabs</span><span class="chip">Gemini TTS</span></div></div>
+<div class="group"><div class="gt">口の動き合わせ</div><div class="chips"><span class="chip">VEED Lip-Sync</span><span class="chip">Sync Lip-Sync v3</span></div></div>
+<div class="note">三面図と「声の手がかり」で、60話続けても同じ人物を保つとしています</div>
+<div class="foot"><span>OpenTV 日本語まとめ</span><span>11</span></div></section><section class="slide"><div class="kicker"><span class="no">12 / 14</span>海外へ広げる</div>
+<h2>一本の作品を<br><em>多言語</em>で配る</h2>
+<ul class="dots">
+ <li>英語・日本語・韓国語・スペイン語の吹き替え</li>
+ <li>吹き替えに合わせた口の動き、SRT字幕も作れる</li>
+ <li>ReelShort・DramaBox・TikTokなどの配信先を想定</li>
+</ul>
+<img class="img mt2" src="img/adapt.jpg" alt="ドラマ化の画面">
+<p class="cap">ドラマ化の画面。リンク・物語・見本・手元の動画から作品を起こす(公式GitHubより)</p>
+<div class="foot"><span>OpenTV 日本語まとめ</span><span>12</span></div></section><section class="slide"><div class="kicker"><span class="no">13 / 14</span>OpenDesignという会社</div>
+<h2>AI創作道具を<br><em>まるごとオープンに</em></h2>
+<div class="quote">いちばん良いAIの道具は、閉じた月額制の中に閉じ込められるべきではない<span class="who">Tom Huang(OpenDesign CEO)の発言を要約</span></div>
+<div class="cards mt2">
+ <div class="card"><b>OpenMotion</b><span>発表動画・商品紹介・モーショングラフィックス</span></div>
+ <div class="card"><b>OpenGame</b><span>ブラウザゲームを作るAIエージェント</span></div>
+ <div class="card lav"><b>OpenDesign Router</b><span>APIキー1つで100以上のモデル</span></div>
+</div>
+<div class="sp"></div>
+<p class="small">同社の各プロジェクトのGitHubスター数は合計14万1000以上(同社の発表)</p>
+<div class="foot"><span>OpenTV 日本語まとめ</span><span>13</span></div></section><section class="slide"><div class="kicker"><span class="no">14 / 14</span>リンクと出典</div>
+<h2>もっと知るには</h2>
+<div class="cards links">
+ <div class="card"><b>発表文(英語)</b><span><a href="https://www.globenewswire.com/news-release/2026/12/23/3426769/0/en/opendesign-launches-opentv-with-200-templates-to-expand-its-open-source-ai-creative-suite.html">GlobeNewswire 2026年12月23日</a></span></div>
+ <div class="card"><b>公式サイト</b><span><a href="https://open-design.ai/open-tv/">open-design.ai/open-tv</a></span></div>
+ <div class="card"><b>GitHub</b><span><a href="https://github.com/nexu-io/opendesign-tv">github.com/nexu-io/opendesign-tv</a></span></div>
+ <div class="card"><b>公式YouTube</b><span><a href="https://www.youtube.com/channel/UChtshixMhvtgBWzoD9R_Qfg">OpenDesign のチャンネル</a></span></div>
+</div>
+<div class="sp"></div>
+<p class="small">画像はOpenDesign TV公式GitHubのREADMEから(2026年12月24日に取得)。数字はすべて同社の発表・公式サイト・GitHubによるもので、独自には確かめていません</p>
+<div class="foot"><span>OpenTV 日本語まとめ</span><span>14</span></div></section>
+</body></html>
